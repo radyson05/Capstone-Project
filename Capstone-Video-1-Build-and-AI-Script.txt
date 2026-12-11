@@ -1,0 +1,16 @@
+VIDEO 1: HOW I BUILT THE SYSTEM WITH AI
+Draft script. Maximum 6 minutes. Show your face. Replace bracketed directions with your actual evidence before recording. This script is not a transcript until it matches your recording.
+
+I used ChatGPT and Codex to help adapt my code, check parts of the software, and draft my documentation. The analysis and the decision are mine. This project is for education and is not investment advice.
+
+My capstone brings together two earlier projects. For Project 1, I researched Nike and its financial and operating performance. For Project 2, I built Sentinel Allocation, an application that compares portfolio allocations and checks investment constraints. My goal was to connect one corporate-finance input to an investment-management decision that a committee can review.
+
+I chose the change in NIKE Direct revenue as the shared input. Nike reported a six percent decline for fiscal 2026. In my app, a decline of at least five percent selects Sentinel's defensive allocation. A less severe decline selects the neutral allocation. That threshold is a scenario rule I selected for this project; it is not an empirically proven investment signal.
+
+I reused the portfolio weights, calculations, and mandate checks from Sentinel. I also reused the research from my Nike project. With Codex, I adapted the application to accept the Nike input, display a committee decision, and include an AI risk review. The AI is asked to interpret the supplied evidence and identify its level of concern. A software guard checks the structure of the response and its evidence identifiers. The guard cannot establish that the AI's reasoning is true, so a person must review it against the evidence.
+
+The system also checks for a contradiction. If the AI calls the risk ordinary when the decline crosses the defensive threshold, the application defers and asks for review. In a software test, a synthetic ordinary-risk response paired with the six percent decline produced that deferral. That response was constructed for a test; it was not an actual AI response.
+
+[Before recording, run Purdue GenAI Studio or use the permitted manual protocol. Show the real prompt and response. Explain one specific claim you checked, the source you used, what you challenged or corrected, and how that affected your conclusion. Do not describe the synthetic test as an AI response.]
+
+AI helped me build and organize the work, but its output still needs to be checked. My current decision is to defer using this system for actual decisions until the required validation is completed. Thank you.
