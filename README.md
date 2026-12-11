@@ -2,7 +2,7 @@
 
 I used ChatGPT/Codex to help adapt code, validate software behavior, and draft documentation. The analysis and decision are mine; this project is educational and not investment advice.
 
-**Working build; not submission-ready.** The locked prediction, actual Purdue AI evidence, final review, GitHub links, and videos remain outstanding. The system is recommended for **deferral** for decision use until those items and independent validation are complete.
+
 
 ## Run locally
 
