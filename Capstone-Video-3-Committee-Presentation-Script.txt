@@ -1,0 +1,26 @@
+VIDEO 3: COMMITTEE PRESENTATION
+Draft script. Maximum 8 minutes. Open with the app running live and your face on camera. Correct this script to match the final recording before submitting it as a transcript.
+
+[Open with the running application visible.]
+
+I used ChatGPT and Codex to help adapt my code, check parts of the software, and draft my documentation. The analysis and the decision are mine. This project is for education and is not investment advice.
+
+Members of the committee, my first recommendation is to withhold any live trade. For research purposes, I recommend examining Sentinel's defensive model allocation for one quarter only if the AI assessment is independently verified, the investment mandate passes, and any conflict between the components is resolved.
+
+My second recommendation is to defer approving this system for decision use. The integration works as a teaching prototype, but it needs a completed AI evidence record, the changed-input test, and further independent validation before a committee should rely on it.
+
+The corporate input is the reported change in NIKE Direct revenue. Nike reported fiscal 2026 revenue of 17.7 billion dollars for this channel, down six percent. Nike also reported a twelve percent decline in digital sales and attributed that decline primarily to reduced traffic. Greater China revenue declined as well. These facts indicate operating pressure worth examining, but they do not tell us what the market will do.
+
+[Show the input and the displayed portfolio.]
+
+The application uses the six percent decline to select the defensive Sentinel allocation. That allocation is 15 percent SPY, 10 percent VXUS, 35 percent IEF, 20 percent GLD, and 20 percent BIL. Its mandate checks pass using the model's fixed assumptions. The five percent threshold that selects the defensive allocation is a research assumption; it has not been established as a valid trading signal.
+
+The AI component reviews the evidence and supplies an operating-risk interpretation. Its response is checked for the required structure and evidence identifiers, but that does not replace a human review. A synthetic test showed that an ordinary-risk label paired with the default decline causes the system to defer because the components disagree.
+
+[Show the real AI review and your documented challenge, and the committed changed-input record and result, if completed. Describe any remaining gaps honestly.]
+
+Several limitations matter to my recommendation. The return and risk inputs are illustrative. The model omits some correlations, uses no live data, and has not been validated through an out-of-sample backtest. Nike's operating results do not establish a causal relationship with a five-fund portfolio. The system cannot determine individual investor suitability or establish Nike's intrinsic value.
+
+I would revisit the deferral after the AI evidence is checked, the changed-input test is completed and reconciled, and the data and methodology receive independent review. A failed mandate, a material contradiction, a data error, or an unsupported AI claim should stop the proposed research process until it is resolved.
+
+My committee ask is therefore to withhold live trading and defer decision use while allowing the system to be studied as an educational prototype. Thank you.
