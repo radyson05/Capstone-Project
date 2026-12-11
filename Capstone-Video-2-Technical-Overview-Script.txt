@@ -1,0 +1,24 @@
+VIDEO 2: TECHNICAL OVERVIEW
+Draft script. Maximum 10 minutes. Show your face. Replace bracketed directions with actual evidence before recording. Correct this script to match what you say before submitting it as a transcript.
+
+I used ChatGPT and Codex to help adapt my code, check parts of the software, and draft my documentation. The analysis and the decision are mine. This project is for education and is not investment advice.
+
+This is the Nike and Sentinel integrated financial analysis system. It combines an operating input from my Nike corporate-finance work with the portfolio and mandate logic from my Sentinel investment-management application.
+
+[Show the repository README and follow its setup commands. Start the application and open it in the browser.]
+
+The user enters a percentage change in NIKE Direct revenue. The default is minus six percent, Nike's reported fiscal 2026 result. Other entries are hypothetical scenarios. The app uses an analyst-defined threshold: a decline of five percent or more selects the risk-off Sentinel portfolio; a less severe decline selects the neutral portfolio. This is a transparent rule for examining a scenario, not evidence of a reliable trading relationship.
+
+In the source code, app.py accepts the input, prepares the AI prompt, validates the response, and applies the decision gate. The reused sentinel.py contains the portfolio weights, return and risk calculations, and mandate checks from Project 2. The portfolio shown on the page is therefore affected by the corporate input. The same input is also included in the AI prompt and the contradiction check.
+
+The generative-AI function sends the evidence and scenario to Purdue GenAI Studio when an API key is available. If the API fails, the app displays the exact prompt for the documented manual protocol. The response is expected to contain a concern label, a short rationale, and evidence identifiers. The guard rejects invalid JSON, unexpected fields, invalid labels, and unknown identifiers. Those checks control format, but they do not prove the factual accuracy of the rationale. A human still needs to inspect the source and reasoning.
+
+[Show your actual AI prompt, output, validation, and a specific challenge or correction after you have completed them.]
+
+For the cross-component test, a synthetic ordinary concern was paired with the default six percent decline. The app displayed a conflict and deferred the action. Invalid JSON was rejected, as was a non-finite input. These are software checks; they are not proof that the economic threshold is predictive.
+
+At the baseline, the defensive weights are 15 percent SPY, 10 percent VXUS, 35 percent IEF, 20 percent GLD, and 20 percent BIL. The mandate check passed under the included teaching assumptions. The modeled annual return is about 5.86 percent, annual volatility about 5.56 percent, and one-month 95 percent value at risk about 2.16 percent. These are not live market data or observed performance.
+
+[Show the changed-input prediction, its pre-run GitHub commit, actual baseline and changed outputs, and your reconciliation only after the record and run are complete. Describe the AI assistance in drafting the prediction accurately.]
+
+The model does not contain a full covariance matrix, a backtest, a live data feed, or an assessment of individual suitability. It does not establish Nike's intrinsic value or prove that Nike Direct revenue should drive a diversified portfolio. Those limitations are why my system disposition is defer. Thank you.
